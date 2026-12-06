@@ -1,0 +1,1 @@
+Bread Motion is an independent project. The uploaded Punchy, Hold My Items and Locomotion JARs were used only to understand high-level animation concepts and version boundaries. Their code, textures, models, scripts, names and bundled assets are not included in this project.

@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "breadmotion",
+  "version": "${version}",
+  "name": "Bread Motion",
+  "description": "Client-side first-person hand and held-item animations for everyday items.",
+  "authors": ["Bread Motion Team"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.breadmotion.BreadMotionClient"]
+  },
+  "mixins": [
+    "breadmotion.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

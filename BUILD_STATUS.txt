@@ -1,0 +1,13 @@
+Bread Motion 0.1.0 build status
+
+Source project: created.
+Metadata/config JSON: validated locally.
+Java syntax/type-shape check: PASSED using javac --release 21 against lightweight temporary API stubs.
+Animation logic: reviewed for hand-side mirroring, movement, idle, use, item-switch and utility-item pose categories.
+26.3 API assumptions: checked against public 26.3 reference documentation for FirstPersonHandsAndItemsRenderer.submitArmWithItem, PlayerRenderState.avatarRenderState, HumanoidRenderState fields and PoseStack methods.
+Actual Minecraft Gradle build: NOT RUN.
+In-game launch test: NOT RUN.
+Reason: environment has Java 21, no Gradle executable, no Gradle wrapper JAR and no network access to fetch JDK 25 or Loom dependencies. Minecraft 26.3 targets Java 25.
+No fake, placeholder or unverified mod JAR is included.
+
+Important prototype limitation: animation transforms currently affect the vanilla arm-and-item pose as one unit. Per-category hold profiles and procedural movement are present, but independent item-to-hand offsets, articulated fingers and custom hand geometry are not implemented yet.
